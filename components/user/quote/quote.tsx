@@ -24,9 +24,9 @@ type ServiceCategory = {
 };
 
 const Quote = () => {
+  
   const quotationRef = useRef<HTMLDivElement>(null);
   const printRef = useRef<HTMLDivElement>(null); // New ref for PDF content
-
   const [isExporting, setIsExporting] = useState(false);
   const [plan, setPlan] = useState("website");
   const [services, setServices] = useState<ServiceCategory[]>([]);
